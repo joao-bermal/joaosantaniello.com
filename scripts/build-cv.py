@@ -40,6 +40,8 @@ TAILORED_JOBS = {
     "/en/cv/pdf/ai-one-page/": ("Joao_Santaniello_Resume_AI_Product_Engineer.pdf", 1),
     "/cv/pdf/ai-agents/": ("Joao_Santaniello_Curriculo_Agentes_IA_PT.pdf", 2),
     "/cv/pdf/ai-agents-one-page/": ("Joao_Santaniello_Curriculo_1pag_Agentes_IA_PT.pdf", 1),
+    "/en/cv/pdf/ai-lead/": ("Joao_Santaniello_CV_AI_Engineering_Lead.pdf", 2),
+    "/en/cv/pdf/ai-lead-one-page/": ("Joao_Santaniello_Resume_AI_Engineering_Lead.pdf", 1),
 }
 
 
