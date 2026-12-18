@@ -335,7 +335,10 @@ const en: Resume = {
       name: 'Oakenmile',
       role: 'US store for a client, built with a multi-agent workflow · 2026',
       text: 'A USD Shopify store for a client selling dog car and home products in the US, delivered in about five weeks with Claude Code: niche and supplier research, brand identity, 15 products with AI imagery, Merchant Center and Google Shopping, plus an operations manual.',
-      links: [{ label: 'oakenmile.com', href: 'https://oakenmile.com' }],
+      links: [
+        { label: 'oakenmile.com', href: 'https://oakenmile.com' },
+        { label: 'Case study', href: '/cases/oakenmile/' },
+      ],
       details: [
         'Run as a multi-agent project: a target state with testable items, a plan, and a task queue CLI where each task claims exclusive resources, so parallel Claude Code sessions do not collide.',
         'Every store change went through a Python change set over the Shopify Admin GraphQL API: dry run by default, a backup of the before state, my explicit approval, then a snapshot of the store after.',
@@ -725,7 +728,10 @@ const pt: Resume = {
       name: 'Oakenmile',
       role: 'Loja nos EUA para um cliente, com fluxo multiagente · 2026',
       text: 'Loja Shopify em dólar para um cliente vender nos EUA, entregue em cerca de cinco semanas com Claude Code: nicho, fornecedores, identidade, 15 produtos, Merchant Center e Google Shopping.',
-      links: [{ label: 'oakenmile.com', href: 'https://oakenmile.com' }],
+      links: [
+        { label: 'oakenmile.com', href: 'https://oakenmile.com' },
+        { label: 'Ver o case', href: '/pt/cases/oakenmile/' },
+      ],
       details: [
         'Projeto conduzido com vários agentes: um estado-alvo com itens testáveis, um plano e uma fila de tarefas em CLI em que cada tarefa reserva recursos exclusivos, para sessões paralelas do Claude Code não colidirem.',
         'Toda mudança na loja passou por um change set em Python sobre a Admin GraphQL API da Shopify: dry run por padrão, backup do estado anterior, minha aprovação explícita e um retrato da loja depois.',

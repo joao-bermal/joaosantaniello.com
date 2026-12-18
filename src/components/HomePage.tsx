@@ -123,12 +123,19 @@ export function HomePage({ locale }: { locale: Locale }) {
                   <p className="mt-3 text-[15px] text-on-night-muted">{w.text[locale]}</p>
                   {w.linkLabel && (
                     <span className="mt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-gold-soft">
-                      {w.linkLabel[locale]} <ArrowUpRight />
+                      {w.linkLabel[locale]} {w.external ? <ArrowUpRight /> : <ArrowRight />}
                     </span>
                   )}
                 </>
               );
               const cls = cx('block rounded-3xl border border-night-line bg-night-2 p-8', w.image && 'md:row-span-2', w.wide && 'md:col-span-2', w.href && 'transition-colors hover:border-gold/60');
+              if (w.href && !w.external) {
+                return (
+                  <Link key={w.key} href={localePath(locale, w.href)} className={cls}>
+                    {body}
+                  </Link>
+                );
+              }
               return w.href ? (
                 <a key={w.key} href={w.href} target="_blank" rel="noopener noreferrer" className={cls}>
                   {body}

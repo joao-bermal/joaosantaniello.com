@@ -231,6 +231,7 @@ export type WorkItem = {
   title: string | Record<Locale, string>;
   text: Record<Locale, string>;
   image?: string;
+  /** External URL, or a site path (made locale aware) when `external` is not set. */
   href?: string;
   linkLabel?: Record<Locale, string>;
   external?: boolean;
@@ -271,9 +272,9 @@ export const work: WorkItem[] = [
       pt: 'Loja Shopify em dólar para um cliente vender nos EUA, entregue em cerca de cinco semanas com Claude Code: nicho e fornecedores, identidade, 15 produtos com imagens de IA, Merchant Center e Google Shopping. Toda mudança na loja passou por dry run, backup e minha aprovação.',
       en: 'A USD Shopify store for a client selling in the US, delivered in about five weeks with Claude Code: niche and suppliers, identity, 15 products with AI imagery, Merchant Center and Google Shopping. Every change to the live store went through a dry run, a backup and my approval.',
     },
-    href: 'https://oakenmile.com',
-    linkLabel: { pt: 'Ver a loja', en: 'Visit the store' },
-    external: true,
+    image: '/assets/oakenmile/pairs/big-dog-car-kit-after.webp',
+    href: '/cases/oakenmile/',
+    linkLabel: { pt: 'Ver o case', en: 'See the case' },
   },
   {
     key: 'retina',

@@ -7,7 +7,8 @@
  * Warm paper, near-black ink and one gold accent, with a dark theme set by
  * <html data-theme="dark"> (ThemeScript + ThemeToggle). `.theme-light` pins a block to
  * the light palette (Miau Atelier sections, printed CV). Miau Atelier tokens (ma-*) are
- * used only inside the Miau Atelier case, to show that brand in its own identity.
+ * used only inside the Miau Atelier case, to show that brand in its own identity; Oakenmile
+ * tokens (oak-*) do the same inside the Oakenmile case.
  */
 :root,
 .theme-light {
@@ -26,6 +27,14 @@
   --gold: #c98a3e;
   --gold-deep: #a9762f;
   --gold-soft: #d9a75c;
+
+  --oak-pine: #1f352e;
+  --oak-linen: #f4efe6;
+  --oak-stone: #e6dfd3;
+  --oak-graphite: #2d3134;
+  --oak-honey: #b8844a;
+  --oak-deep: #7a5428;
+  --oak-muted: #5c5f61;
 
   --ma-ivory: #f8f4ed;
   --ma-sand: #eadccb;
@@ -73,6 +82,13 @@
   --color-gold: var(--gold);
   --color-gold-deep: var(--gold-deep);
   --color-gold-soft: var(--gold-soft);
+  --color-oak-pine: var(--oak-pine);
+  --color-oak-linen: var(--oak-linen);
+  --color-oak-stone: var(--oak-stone);
+  --color-oak-graphite: var(--oak-graphite);
+  --color-oak-honey: var(--oak-honey);
+  --color-oak-deep: var(--oak-deep);
+  --color-oak-muted: var(--oak-muted);
   --color-ma-ivory: var(--ma-ivory);
   --color-ma-sand: var(--ma-sand);
   --color-ma-taupe: var(--ma-taupe);
@@ -85,6 +101,8 @@
   --font-sans: var(--font-plex), system-ui, sans-serif;
   --font-ma-serif: var(--font-playfair), Georgia, serif;
   --font-ma-sans: var(--font-montserrat), system-ui, sans-serif;
+  --font-oak-serif: var(--font-bitter), Georgia, serif;
+  --font-oak-sans: var(--font-figtree), system-ui, sans-serif;
 }
 
 html {
