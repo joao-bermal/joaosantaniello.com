@@ -14,7 +14,7 @@ const [bizpoke, alignerr, intern] = base.experience;
 
 export const resumeAgentic: Resume = {
   ...base,
-  headline: 'Agentic Software Engineer · Evaluating AI-Generated Code, Test-Driven Delivery with Coding Agents',
+  headline: 'Software Engineer · Evaluating AI-Generated Code, Test-Driven Delivery with Coding Agents',
   summary:
     'Software engineer with six years of production experience who now ships most code through coding agents, and treats tests and review as the part that cannot be delegated. At Alignerr I evaluated frontier code models for LiveCodeBench and BigCodeBench: Python problems with reference solutions and test suites designed to break at least 2 of 4 frontier models, with a written failure analysis for every problem. In October 2026 I applied the same discipline at Bizpoke in a nine-day pilot where a Claude Code manager agent and other coding agents rewrote a legacy teleophthalmology platform in parallel: 131 of 145 planned tasks integrated, 3,151 API tests at 99% coverage, 1,129 web tests and 136 end-to-end journeys, with specs before code, TDD and written reviews that sent back agent work with security gaps. I also build agents myself (Claude API orchestrator with sub-agents, measured by cost, latency and how many drafts people approve unchanged), codified 15 shared Claude Code skills used across 16 client project folders, and delivered a client e-commerce store with a multi-agent workflow where every live change needed a dry run and my approval. Before AI I was the main developer of a teleophthalmology platform in production and wrote FastAPI, Node.js, React and Python by hand for years. MBA in Software Engineering (USP/ESALQ, deep learning thesis graded 9/10), fluent English with US teams.',
   summaryShort:
