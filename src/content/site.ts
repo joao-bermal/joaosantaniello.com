@@ -264,6 +264,18 @@ export const work: WorkItem[] = [
     external: true,
   },
   {
+    key: 'oakenmile',
+    tag: { pt: 'E-commerce para cliente · no ar', en: 'Client e-commerce · live' },
+    title: 'Oakenmile',
+    text: {
+      pt: 'Loja Shopify em dólar para um cliente vender nos EUA, entregue em cerca de cinco semanas com Claude Code: nicho e fornecedores, identidade, 15 produtos com imagens de IA, Merchant Center e Google Shopping. Toda mudança na loja passou por dry run, backup e minha aprovação.',
+      en: 'A USD Shopify store for a client selling in the US, delivered in about five weeks with Claude Code: niche and suppliers, identity, 15 products with AI imagery, Merchant Center and Google Shopping. Every change to the live store went through a dry run, a backup and my approval.',
+    },
+    href: 'https://oakenmile.com',
+    linkLabel: { pt: 'Ver a loja', en: 'Visit the store' },
+    external: true,
+  },
+  {
     key: 'retina',
     tag: { pt: 'Deep learning · MBA USP/Esalq', en: 'Deep learning · MBA USP/Esalq' },
     title: { pt: 'Risco cardiovascular por imagem', en: 'Cardiovascular risk from retinal images' },
@@ -301,8 +313,8 @@ export const work: WorkItem[] = [
     tag: { pt: 'Atuação profissional', en: 'Professional work' },
     title: { pt: 'Dados, sistemas e IA na Bizpoke', en: 'Data, systems and AI at Bizpoke' },
     text: {
-      pt: 'Desde 2021 na Bizpoke Soluções em Software: análises geoespaciais e dashboards para a Aegea, um dos maiores grupos de saneamento do Brasil; a reescrita do ISPDrive, SaaS de armazenamento para provedores de internet; o app de campo DOMO da Equatorial Energia; e nove skills de Claude Code usadas pelo time em 13 projetos.',
-      en: 'At Bizpoke Soluções em Software since 2021: geospatial analyses and dashboards for Aegea, one of the largest sanitation groups in Brazil; the rewrite of ISPDrive, a storage SaaS for internet providers; the DOMO field app for Equatorial Energia; and nine Claude Code skills the team uses across 13 projects.',
+      pt: 'Desde 2021 na Bizpoke Soluções em Software: análises geoespaciais e dashboards para a Aegea, um dos maiores grupos de saneamento do Brasil; a reescrita do ISPDrive, SaaS de armazenamento para provedores de internet; o app de campo DOMO da Equatorial Energia; 15 skills de Claude Code usadas pelo time em 16 pastas de projetos; e um piloto de nove dias em que agentes de código reescreveram o EyeConnect em FastAPI e Next.js.',
+      en: 'At Bizpoke Soluções em Software since 2021: geospatial analyses and dashboards for Aegea, one of the largest sanitation groups in Brazil; the rewrite of ISPDrive, a storage SaaS for internet providers; the DOMO field app for Equatorial Energia; 15 Claude Code skills the team uses across 16 project folders; and a nine-day pilot in which coding agents rewrote EyeConnect in FastAPI and Next.js.',
     },
     wide: true,
   },

@@ -117,21 +117,21 @@ const en: Resume = {
   headline: 'Software Engineer · Full-Stack, AI-Augmented Delivery and Geospatial Data',
   location: 'São José dos Campos, SP, Brazil',
   summary:
-    'Software engineer with six years of production experience across water utilities, energy, healthcare and telecom. I build full-stack products and data pipelines with FastAPI, Node.js, React, Next.js, Python and ArcGIS. I was the main developer of EyeConnect, a teleophthalmology platform in production, from its clinic DICOM gateway to OCR exam intake, rewrote ISPDrive, a multi-tenant SaaS for internet providers, and build the geospatial analyses behind expansion studies at Aegea, one of the largest sanitation groups in Brazil. Claude Code is now my primary environment. MBA in Software Engineering (USP/ESALQ, deep learning thesis graded 9/10), fluent English with US teams.',
+    'Software engineer with six years of production experience across water utilities, energy, healthcare and telecom. I build full-stack products and data pipelines with FastAPI, Node.js, React, Next.js, Python and ArcGIS. I was the main developer of EyeConnect, a teleophthalmology platform in production, from its clinic DICOM gateway to OCR exam intake, rewrote ISPDrive, a multi-tenant SaaS for internet providers, and build the geospatial analyses behind expansion studies at Aegea, one of the largest sanitation groups in Brazil. Claude Code is now my primary environment: I led a nine-day pilot in which coding agents rewrote a legacy platform in parallel, and built a US e-commerce store for a client with a multi-agent workflow. MBA in Software Engineering (USP/ESALQ, deep learning thesis graded 9/10), fluent English with US teams.',
   summaryShort:
     'Software engineer with six years of production experience in water utilities, energy, healthcare and telecom. Main developer of EyeConnect, a teleophthalmology platform in production, and of the ISPDrive rewrite. For Aegea I cut a geospatial workflow from 3+ hours to about 20 minutes. AI-native with Claude Code and MCP. MBA (USP/ESALQ, thesis 9/10), fluent English.',
   summaryExtra: [
     'How I work now: Claude Code writes most first drafts and I own the result. I plan the change, write the guardrails into skills and CLAUDE.md files, read every diff, run the tests and check the running software before anything ships. That habit comes from years of writing FastAPI, Node.js, Meteor, React and Python by hand, and from writing benchmark problems designed to make frontier models fail.',
-    'Where it shows: a teleophthalmology platform in production, from the gateway installed at clinics to the doctor’s report; a white-label storage SaaS resold by internet providers; the geospatial analyses behind water and sewer concession studies for one of the largest sanitation groups in Brazil; a US e-commerce brand I run on my own; and a public demo of multi-brand AI support triage.',
+    'Where it shows: a teleophthalmology platform in production, from the gateway installed at clinics to the doctor’s report; a white-label storage SaaS resold by internet providers; the geospatial analyses behind water and sewer concession studies for one of the largest sanitation groups in Brazil; a US e-commerce brand I run on my own; a US store I built for a client with a multi-agent workflow; and a public demo of multi-brand AI support triage.',
   ],
   highlights: [
     { value: '6 years', label: 'building software in production since 2020' },
     { value: '3h to 20 min', label: 'on a recurring geospatial workflow at Aegea' },
     { value: '~40%', label: 'of EyeConnect’s production code, more than any other author' },
     { value: '9/10', label: 'MBA thesis in computer vision at USP/ESALQ' },
-    { value: '14 devices', label: 'read by the EyeConnect OCR pipeline while I led it' },
+    { value: '131 of 145', label: 'tasks integrated by coding agents in a nine-day rewrite pilot' },
     { value: '358 to 11 px', label: 'optic disc center error after I trained a detector for my thesis pipeline' },
-    { value: '9 skills', label: 'shared Claude Code skills used across 13 client projects' },
+    { value: '15 skills', label: 'shared Claude Code skills used across 16 client project folders' },
     { value: 'US$0.03', label: 'per ticket in the Triage Desk AI support demo' },
   ],
   experience: [
@@ -154,6 +154,7 @@ const en: Resume = {
             'Built geofeasibility layers (addresses within 50 m of the water network) enriched with CNEFE attributes and income classes by census tract, used to prioritize prospect regions.',
             'Processed rooftop counts from BDGD for Ceará and Santa Catarina with urban and rural filters and published them as dashboards in staging and production.',
             'Modeled a customer reputation layer for Pará by geocoding records against CNEFE and handed the data model to the Aegea data team.',
+            'Led the move of the BDGD dashboards from hosted layers to Aegea’s Oracle database: the Pernambuco pilot runs in staging, and I mapped the other 31 dashboards into migration waves.',
             'Consolidated the solid waste database for Rio de Janeiro and produced thematic maps, heatmaps and dashboards for the landfill program.',
             'Defined how the first and last measurement of each well are calculated and added closed valve classification to the measurement beacons.',
             'Created a topology correction tool in GeoPandas and a symbology standardization toolbox reused across dashboards.',
@@ -175,9 +176,12 @@ const en: Resume = {
             'The ClickUp routine builds status reports from Epic cards, per project and as a consolidated portfolio view, replacing hand-written updates.',
             'BizpokeBI runs on FastAPI, DuckDB with Apache Sedona, H3 indexing and Redis queues; the bizpoke MCP server gives Claude its dataset catalog, processing pipelines, jobs and ArcGIS tools, with every write gated by explicit approval and an audit log.',
             'Produced specs, a living requirements table, acceptance test notebooks and formal delivery documents (.docx and PDF) from shared templates, taking features from request to production on ArcGIS Enterprise 11.5.',
+            'Packaged a Regenera routine as a skill: when a new field spreadsheet arrives, one script rebuilds the three Survey123 form lists, replaces on the portal only the ones that changed (same item, same link) and syncs the wells and collectors registry in the database.',
+            'Pilot design: same MongoDB and document format as the legacy app for a single cutover with rollback, 67 specs that document legacy behavior with file and line references before any code, task claims on exclusive file paths, written reviews that block new work, and one machine-wide lock for heavy test runs.',
           ],
           bullets: [
-            'Authored a shared library of nine Claude Code skills and a root CLAUDE.md inherited by 13 Aegea project folders (project bootstrap, ArcGIS API client, dashboard editing, delivery documents, status reporting), so every teammate works from the same playbook.',
+            'Ran a nine-day pilot rewrite of EyeConnect, a legacy Meteor platform, into FastAPI and Next.js 16 with coding agents in parallel git worktrees under a Claude Code manager agent: 131 of 145 planned tasks integrated, with 3,151 API tests at 99% coverage, 1,129 web tests and 136 end-to-end journeys, and my approval before any push or deploy.',
+            'Authored a shared library of 15 Claude Code skills and a root CLAUDE.md inherited by 16 Aegea project folders (project bootstrap, ArcGIS API client, dashboard editing, Oracle queries, delivery documents, status reporting), so every teammate works from the same playbook.',
             'Connected Claude Code through MCP to ClickUp for daily client status reports, and contributed to BizpokeBI, our geospatial data platform, and its bizpoke MCP server with approval-gated writes.',
           ],
         },
@@ -198,11 +202,11 @@ const en: Resume = {
             'Exam locking with automatic release after an hour and an email to the doctor, SMS and email notifications with Short.io links, an SMS credit monitor, an SMS resend area, invoicing reports (overall and per doctor), cost reports per clinic and payer types for public, private and health plan exams.',
             'Upgraded Meteor from 1.10 to 2.7, 2.8 and 2.15 and replaced the agenda job package, keeping Docker and Meteor Up deploys running for development, QA and production.',
             'Smaller changes to older integrations: patient phone lookup in a hospital TASY (Oracle) database, and SFTP support for the Phelcom Eyer retinal camera with an OpenSSH server locked to SFTP in a chroot.',
+            'Generated rule-based draft reports for visual field and OCT exams and structured reports with PDF output, and integrated the Clinic Web (Linx) API to find patients by CPF and send exams back.',
           ],
           bullets: [
             'Built, as sole developer, a Raspberry Pi exam gateway for clinics: Orthanc receives DICOM from eye devices, and a Node.js service classifies exams, reads PDF reports with AWS Textract and posts them to the platform over OpenVPN.',
             'Brought the OCR into the platform: bulk PDF uploads to S3, AWS Textract and parsers for 14 exam devices (Zeiss Cirrus and HFA, Spectralis and others), with deduplication and retries.',
-            'Generated rule-based draft reports for visual field and OCT exams and structured reports with PDF output, and integrated the Clinic Web (Linx) API to find patients by CPF and send exams back.',
           ],
         },
         {
@@ -254,8 +258,7 @@ const en: Resume = {
         'Co-designed the CITIUS/Regenera landfill biogas data model and kept production ArcGIS dashboards running through the Enterprise 11.5 migration.',
         'Main developer of EyeConnect (teleophthalmology, in production): Raspberry Pi DICOM gateway and OCR exam intake with AWS Textract.',
         'Rewrote ISPDrive, a multi-tenant storage SaaS for internet providers, in FastAPI, MongoDB and Next.js 14.',
-        'Authored nine shared Claude Code skills and MCP connections (ClickUp, the bizpoke MCP server) used across 13 Aegea projects.',
-        'Led front-end and mobile delivery for DOMO (Equatorial Energia): offline map editing in React Native plus Next.js, TypeScript and Redux screens.',
+        'Ran a nine-day pilot in which coding agents under a Claude Code manager agent rewrote EyeConnect (131 of 145 tasks), and authored 15 shared Claude Code skills used across 16 Aegea project folders.',
       ],
     },
     {
@@ -329,6 +332,21 @@ const en: Resume = {
       onePage: 'Live demo: Claude agent with sub-agents in a Supabase Edge Function, n8n workflows, RLS with pgTAP tests, Next.js on Vercel.',
     },
     {
+      name: 'Oakenmile',
+      role: 'US store for a client, built with a multi-agent workflow · 2026',
+      text: 'A USD Shopify store for a client selling dog car and home products in the US, delivered in about five weeks with Claude Code: niche and supplier research, brand identity, 15 products with AI imagery, Merchant Center and Google Shopping, plus an operations manual.',
+      links: [{ label: 'oakenmile.com', href: 'https://oakenmile.com' }],
+      details: [
+        'Run as a multi-agent project: a target state with testable items, a plan, and a task queue CLI where each task claims exclusive resources, so parallel Claude Code sessions do not collide.',
+        'Every store change went through a Python change set over the Shopify Admin GraphQL API: dry run by default, a backup of the before state, my explicit approval, then a snapshot of the store after.',
+        'Fulfillment through CJ Dropshipping and AliExpress via DSers, with Stripe and PayPal at checkout and supplier costs checked against prices to keep a margin floor.',
+        'Theme work in Liquid: a brand buy now action, Judge.me reviews in the brand style and kit images that show every part.',
+        'Google Shopping campaign limited to six products picked by break-even conversion rate, with a daily cap and an end date, and a scheduled weekly agent routine that reads supplier stock, costs, Merchant Center and ad results without changing anything.',
+      ],
+      stack: ['Shopify', 'Liquid', 'Admin GraphQL', 'Python', 'Claude Code', 'Google Merchant Center', 'Google Ads'],
+      onePage: 'Store delivered in five weeks with Claude Code; live changes gated by dry run and approval.',
+    },
+    {
       name: 'Retinal AVR pipeline',
       role: 'MBA thesis in deep learning · 2025 to 2026',
       text: 'PyTorch pipeline that estimates the arteriolar-to-venular ratio, a cardiovascular risk marker, from retinal photographs: a U-Net segments vessels (Dice 0.79 on held-out DRIVE images), a ResNet-50 network separates arteries from veins, and an optic disc model cut the disc center error from 358 to 11 px for Knudtson caliber measurement.',
@@ -360,6 +378,7 @@ const en: Resume = {
         'Conversion work: a buy-now flow, size and fit metafields on the 15 live products, a delivery and returns summary, a shipping FAQ, abandoned checkout emails and Judge.me reviews in the brand style.',
       ],
       stack: ['Shopify', 'Liquid', 'Admin GraphQL', 'Stripe', 'Python', 'Next.js', 'Generative AI'],
+      webOnly: true,
     },
     {
       name: 'NAMMAN',
@@ -490,21 +509,21 @@ const pt: Resume = {
   headline: 'Engenheiro de Software · Full-Stack, Entrega com IA e Dados Geoespaciais',
   location: 'São José dos Campos, SP',
   summary:
-    'Engenheiro de software com seis anos de experiência em produção nos setores de saneamento, energia, saúde e telecom. Construo produtos full-stack e pipelines de dados com FastAPI, Node.js, React, Next.js, Python e ArcGIS. Fui o principal desenvolvedor do EyeConnect, plataforma de teleoftalmologia em produção, do gateway DICOM das clínicas à entrada de exames por OCR, reescrevi o ISPDrive, SaaS multi-tenant para provedores de internet, e construo as análises geoespaciais dos estudos de expansão da Aegea, um dos maiores grupos de saneamento do Brasil. Hoje o Claude Code é meu principal ambiente de desenvolvimento. MBA em Engenharia de Software (USP/ESALQ, TCC em deep learning com nota 9/10) e inglês fluente com times dos EUA.',
+    'Engenheiro de software com seis anos de experiência em produção nos setores de saneamento, energia, saúde e telecom. Construo produtos full-stack e pipelines de dados com FastAPI, Node.js, React, Next.js, Python e ArcGIS. Fui o principal desenvolvedor do EyeConnect, plataforma de teleoftalmologia em produção, do gateway DICOM das clínicas à entrada de exames por OCR, reescrevi o ISPDrive, SaaS multi-tenant para provedores de internet, e construo as análises geoespaciais dos estudos de expansão da Aegea, um dos maiores grupos de saneamento do Brasil. Hoje o Claude Code é meu principal ambiente de desenvolvimento: liderei um piloto de nove dias em que agentes de código reescreveram em paralelo uma plataforma legada, e construí para um cliente uma loja de e-commerce nos EUA com um fluxo multiagente. MBA em Engenharia de Software (USP/ESALQ, TCC em deep learning com nota 9/10) e inglês fluente com times dos EUA.',
   summaryShort:
     'Engenheiro de software com seis anos de experiência em produção em saneamento, energia, saúde e telecom. Principal desenvolvedor do EyeConnect (teleoftalmologia) e da reescrita do ISPDrive. Na Aegea, reduzi um fluxo geoespacial de 3+ horas para cerca de 20 minutos. IA via Claude Code e MCP. MBA (USP/ESALQ, TCC 9/10), inglês fluente.',
   summaryExtra: [
     'Como trabalho hoje: o Claude Code escreve a maior parte dos primeiros rascunhos e eu respondo pelo resultado. Planejo a mudança, escrevo as salvaguardas em skills e arquivos CLAUDE.md, leio cada diff, rodo os testes e confiro o software funcionando antes de qualquer entrega. Esse hábito vem de anos escrevendo FastAPI, Node.js, Meteor, React e Python à mão, e de escrever problemas de benchmark desenhados para fazer modelos de ponta errarem.',
-    'Onde isso aparece: uma plataforma de teleoftalmologia em produção, do gateway instalado nas clínicas até o laudo do médico; um SaaS de armazenamento white-label revendido por provedores de internet; as análises geoespaciais dos estudos de concessão de água e esgoto de um dos maiores grupos de saneamento do Brasil; uma marca de e-commerce nos EUA que opero sozinho; e uma demo pública de triagem de suporte com IA para várias marcas.',
+    'Onde isso aparece: uma plataforma de teleoftalmologia em produção, do gateway instalado nas clínicas até o laudo do médico; um SaaS de armazenamento white-label revendido por provedores de internet; as análises geoespaciais dos estudos de concessão de água e esgoto de um dos maiores grupos de saneamento do Brasil; uma marca de e-commerce nos EUA que opero sozinho; uma loja nos EUA que construí para um cliente com um fluxo multiagente; e uma demo pública de triagem de suporte com IA para várias marcas.',
   ],
   highlights: [
     { value: '6 anos', label: 'construindo software em produção desde 2020' },
     { value: '3h para 20 min', label: 'em um fluxo geoespacial recorrente da Aegea' },
     { value: '~40%', label: 'do código do EyeConnect em produção, mais que qualquer outro autor' },
     { value: '9/10', label: 'no TCC do MBA em visão computacional na USP/ESALQ' },
-    { value: '14 aparelhos', label: 'lidos pelo pipeline de OCR do EyeConnect enquanto eu liderava' },
+    { value: '131 de 145', label: 'tarefas integradas por agentes de código num piloto de reescrita de nove dias' },
     { value: '358 para 11 px', label: 'de erro no centro do disco óptico depois que treinei um detector no pipeline do TCC' },
-    { value: '9 skills', label: 'de Claude Code compartilhadas em 13 projetos de clientes' },
+    { value: '15 skills', label: 'de Claude Code compartilhadas em 16 pastas de projetos de clientes' },
     { value: 'US$ 0,03', label: 'por ticket na demo de suporte com IA do Triage Desk' },
   ],
   experience: [
@@ -527,15 +546,16 @@ const pt: Resume = {
             'Construí camadas de geofactíveis (endereços a até 50 m da rede de água) enriquecidas com atributos do CNEFE e classes de renda por setor censitário, usadas para priorizar regiões de prospecção.',
             'Processei a contagem de telhados da BDGD para Ceará e Santa Catarina com filtros urbano e rural e publiquei os resultados em dashboards de homologação e produção.',
             'Modelei a camada de reputação de clientes do Pará geocodificando registros com o CNEFE e entreguei o modelo de dados ao time de dados da Aegea.',
+            'Conduzi a migração dos dashboards da BDGD de camadas hospedadas para o Oracle da Aegea: o piloto de Pernambuco roda em homologação, e mapeei os outros 31 dashboards em ondas de migração.',
             'Consolidei a base de resíduos sólidos do Rio de Janeiro e produzi mapas temáticos, heatmaps e dashboards para o programa de aterros.',
             'Defini o cálculo da medição inicial e final de cada poço e adicionei a classificação de válvula fechada aos faróis de medição.',
             'Criei uma ferramenta de correção de topologia em GeoPandas e uma toolbox de padronização de simbologia reaproveitada nos dashboards.',
+            'Mantive os painéis de produção funcionando na migração para o ArcGIS Enterprise 11.5, auditando e corrigindo dashboards, e criei um script de governança que aponta itens sem uso no portal para limpeza.',
           ],
           bullets: [
             'Reduzi um fluxo geoespacial recorrente de mais de 3 horas para cerca de 20 minutos com o Spatial Extractor, ferramenta em Python e GeoPandas com spatial joins paralelos, validação e exportação para Excel e Shapefile.',
             'Entreguei indicadores por setor censitário para 16 estados cruzando Censo do IBGE, endereços do CNEFE e registros da BDGD da ANEEL, dando ao time de expansão estimativas de demanda para estudos de concessão.',
             'Participei da definição do modelo de dados CITIUS/Regenera para o biogás de aterros e fiz a carga dos dados históricos, que alimentam painéis com faróis de medição e classes de CH4 normalizado.',
-            'Mantive os painéis de produção funcionando na migração para o ArcGIS Enterprise 11.5, auditando e corrigindo dashboards, e criei um script de governança que aponta itens sem uso no portal para limpeza.',
           ],
         },
         {
@@ -548,9 +568,12 @@ const pt: Resume = {
             'A rotina do ClickUp monta os status reports a partir dos cards de Epic, por projeto e numa visão consolidada do portfólio, substituindo atualizações escritas à mão.',
             'O BizpokeBI roda em FastAPI, DuckDB com Apache Sedona, indexação H3 e filas no Redis; o servidor MCP bizpoke dá ao Claude o catálogo de datasets, os pipelines de processamento, os jobs e as ferramentas do ArcGIS, com toda gravação sujeita a aprovação explícita e a um log de auditoria.',
             'Produzi especificações, uma tabela viva de requisitos, notebooks de testes de aceite e documentos formais de entrega (.docx e PDF) a partir de modelos compartilhados, levando funcionalidades da solicitação à produção no ArcGIS Enterprise 11.5.',
+            'Transformei uma rotina da Regenera em skill: quando chega uma planilha de campo nova, um script refaz as três listas do formulário do Survey123, troca no Portal só as que mudaram (mesmo item, mesmo link) e sincroniza o cadastro de poços e coletores no banco.',
+            'Desenho do piloto: mesmo MongoDB e mesmo formato de documentos do sistema legado, para uma virada única com rollback; 67 especificações que documentam o comportamento legado com arquivo e linha antes de qualquer código; tarefas reservadas por caminhos de arquivo exclusivos; revisões escritas que bloqueiam trabalho novo; e uma trava única na máquina para os testes pesados.',
           ],
           bullets: [
-            'Criei uma biblioteca compartilhada de nove skills de Claude Code e um CLAUDE.md raiz herdado por 13 pastas de projetos da Aegea (bootstrap de projeto, cliente da API do ArcGIS, edição de dashboards, documentos de entrega, status reports), para todo o time trabalhar com o mesmo playbook.',
+            'Conduzi um piloto de nove dias de reescrita do EyeConnect, plataforma legada em Meteor, para FastAPI e Next.js 16 com agentes de código em git worktrees paralelos sob um agente gerente no Claude Code: 131 de 145 tarefas planejadas integradas, com 3.151 testes de API e 99% de cobertura, 1.129 testes web e 136 jornadas ponta a ponta, e minha aprovação antes de qualquer push ou deploy.',
+            'Criei uma biblioteca compartilhada de 15 skills de Claude Code e um CLAUDE.md raiz herdado por 16 pastas de projetos da Aegea (bootstrap de projeto, cliente da API do ArcGIS, edição de dashboards, consultas no Oracle, documentos de entrega, status reports), para todo o time trabalhar com o mesmo playbook.',
             'Conectei o Claude Code ao ClickUp via MCP para status reports diários aos clientes e contribuí com o BizpokeBI, nossa plataforma de dados geoespaciais, e com o seu servidor MCP bizpoke, com gravações sujeitas a aprovação.',
           ],
         },
@@ -571,11 +594,11 @@ const pt: Resume = {
             'Trava de exames com liberação automática após uma hora e e-mail ao médico, notificações por SMS e e-mail com links do Short.io, monitoramento de créditos de SMS, área de reenvio de SMS, relatórios de faturamento (geral e por médico), relatórios de custo por clínica e tipos de pagador (SUS, particular e convênio).',
             'Atualizei o Meteor da versão 1.10 para a 2.7, a 2.8 e a 2.15 e substituí o pacote de jobs agenda, mantendo os deploys com Docker e Meteor Up nos ambientes de desenvolvimento, QA e produção.',
             'Mudanças menores em integrações antigas: busca do telefone do paciente no banco TASY (Oracle) de um hospital e suporte a SFTP para a câmera de retina Phelcom Eyer, com um servidor OpenSSH restrito a SFTP em chroot.',
+            'Gerei pré-laudos automáticos por regras para campo visual e OCT e laudos estruturados com saída em PDF, e integrei a API da Clinic Web (Linx) para buscar pacientes pelo CPF e devolver os exames.',
           ],
           bullets: [
             'Construí sozinho um gateway de exames em Raspberry Pi para clínicas: o Orthanc recebe o DICOM dos aparelhos e um serviço Node.js classifica os exames, lê os PDFs com AWS Textract e envia tudo à plataforma via OpenVPN.',
             'Levei o OCR para a plataforma: upload de PDFs em lote para o S3, AWS Textract e leitores para 14 aparelhos (Zeiss Cirrus e HFA, Spectralis e outros), com deduplicação e novas tentativas.',
-            'Gerei pré-laudos automáticos por regras para campo visual e OCT e laudos estruturados com saída em PDF, e integrei a API da Clinic Web (Linx) para buscar pacientes pelo CPF e devolver os exames.',
           ],
         },
         {
@@ -627,8 +650,7 @@ const pt: Resume = {
         'Participei da definição do modelo de dados CITIUS/Regenera (biogás de aterros) e mantive os painéis do ArcGIS em produção na migração para o Enterprise 11.5.',
         'Principal desenvolvedor do EyeConnect (teleoftalmologia, em produção): gateway DICOM em Raspberry Pi e entrada de exames por OCR com AWS Textract.',
         'Reescrevi o ISPDrive, SaaS multi-tenant de armazenamento para provedores, em FastAPI, MongoDB e Next.js 14.',
-        'Criei nove skills compartilhadas de Claude Code e conexões MCP (ClickUp, servidor bizpoke) usadas em 13 projetos da Aegea.',
-        'Liderei o front-end e o mobile do DOMO (Equatorial Energia): edição de mapas offline em React Native e telas em Next.js, TypeScript e Redux.',
+        'Conduzi um piloto de nove dias em que agentes de código sob um agente gerente no Claude Code reescreveram o EyeConnect (131 de 145 tarefas), e criei 15 skills de Claude Code usadas em 16 pastas de projetos da Aegea.',
       ],
     },
     {
@@ -700,6 +722,21 @@ const pt: Resume = {
       onePage: 'Demo publicada: agente Claude com subagentes numa Edge Function do Supabase, n8n, RLS com pgTAP e Next.js na Vercel.',
     },
     {
+      name: 'Oakenmile',
+      role: 'Loja nos EUA para um cliente, com fluxo multiagente · 2026',
+      text: 'Loja Shopify em dólar para um cliente vender nos EUA, entregue em cerca de cinco semanas com Claude Code: nicho, fornecedores, identidade, 15 produtos, Merchant Center e Google Shopping.',
+      links: [{ label: 'oakenmile.com', href: 'https://oakenmile.com' }],
+      details: [
+        'Projeto conduzido com vários agentes: um estado-alvo com itens testáveis, um plano e uma fila de tarefas em CLI em que cada tarefa reserva recursos exclusivos, para sessões paralelas do Claude Code não colidirem.',
+        'Toda mudança na loja passou por um change set em Python sobre a Admin GraphQL API da Shopify: dry run por padrão, backup do estado anterior, minha aprovação explícita e um retrato da loja depois.',
+        'Fornecimento pela CJ Dropshipping e pelo AliExpress via DSers, com Stripe e PayPal no checkout e custos de fornecedor conferidos contra os preços para manter uma margem mínima.',
+        'Trabalho no tema em Liquid: botão de compra direta da marca, avaliações do Judge.me no estilo da marca e imagens dos kits mostrando cada peça.',
+        'Campanha de Google Shopping limitada a seis produtos escolhidos pela taxa de conversão de equilíbrio, com teto diário e data de término, e uma rotina semanal agendada em que um agente lê estoque, custos, Merchant Center e resultados dos anúncios sem mudar nada.',
+      ],
+      stack: ['Shopify', 'Liquid', 'Admin GraphQL', 'Python', 'Claude Code', 'Google Merchant Center', 'Google Ads'],
+      onePage: 'Loja entregue em cinco semanas com Claude Code; mudanças na loja só com dry run e aprovação.',
+    },
+    {
       name: 'Pipeline de AVR em retinografias',
       role: 'TCC do MBA em deep learning · 2025 a 2026',
       text: 'Pipeline em PyTorch que estima a razão arteríolo-venular, marcador de risco cardiovascular, em retinografias: uma U-Net segmenta os vasos (Dice 0,79 em imagens do DRIVE fora do treino), uma rede com ResNet-50 separa artérias de veias e um detector de disco óptico reduziu o erro do centro de 358 para 11 px para medir os calibres por Knudtson.',
@@ -731,6 +768,7 @@ const pt: Resume = {
         'Trabalho de conversão: fluxo de compra direta, metafields de tamanho e caimento nos 15 produtos ativos, resumo de entrega e devolução, FAQ de frete, e-mails de checkout abandonado e avaliações do Judge.me no estilo da marca.',
       ],
       stack: ['Shopify', 'Liquid', 'Admin GraphQL', 'Stripe', 'Python', 'Next.js', 'IA generativa'],
+      webOnly: true,
     },
     {
       name: 'NAMMAN',

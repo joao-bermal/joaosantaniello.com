@@ -14,9 +14,9 @@ export const resumeAI: Resume = {
   meta: { title: 'CV', description: 'João Vitor Bermal Santaniello, AI product engineer.' },
   headline: 'AI Product Engineer · Claude Code, Next.js on Vercel, Supabase and n8n for E-commerce',
   summary:
-    'Software engineer with six years of production experience who now builds AI-natively. Claude Code is my primary development environment: I orchestrate it to ship production software, and I read, review and correct what it generates. In 2026 I shipped two Next.js applications to production on Vercel, built and run a US e-commerce brand on Shopify with Python automation over the Admin GraphQL API and an AI image pipeline, built a live multi-brand support triage demo with Claude agents, Supabase and n8n, and authored a library of nine Claude Code skills that my team at Bizpoke shares across 13 client projects, connected to ClickUp, our internal data platform and the store through MCP (including a Composio server). Before AI I wrote FastAPI, Node.js, React and Python by hand for years, including ArcGIS pipelines for large utilities. MBA in Software Engineering (USP/ESALQ), fluent English, remote work with US teams.',
+    'Software engineer with six years of production experience who now builds AI-natively. Claude Code is my primary development environment: I orchestrate it to ship production software, and I read, review and correct what it generates. In 2026 I shipped two Next.js applications to production on Vercel, built and run a US e-commerce brand on Shopify with Python automation over the Admin GraphQL API and an AI image pipeline, built a live multi-brand support triage demo with Claude agents, Supabase and n8n, and authored a library of 15 Claude Code skills that my team at Bizpoke shares across 16 client project folders, connected to ClickUp, our internal data platform and the store through MCP (including a Composio server). Before AI I wrote FastAPI, Node.js, React and Python by hand for years, including ArcGIS pipelines for large utilities. MBA in Software Engineering (USP/ESALQ), fluent English, remote work with US teams.',
   summaryShort:
-    'Software engineer with six years of production experience who now builds AI-natively, with Claude Code as my primary environment. In 2026 I shipped two Next.js apps to production on Vercel, built and run a US Shopify brand with Admin GraphQL automation and an AI image pipeline, and authored nine Claude Code skills my team shares across 13 client projects, connected to ClickUp through MCP. Years of hand-written FastAPI, Node.js, React and Python before AI.',
+    'Software engineer with six years of production experience who now builds AI-natively, with Claude Code as my primary environment. In 2026 I shipped two Next.js apps to production on Vercel, built and run a US Shopify brand with Admin GraphQL automation and an AI image pipeline, and authored 15 Claude Code skills my team shares across 16 client project folders, connected to ClickUp through MCP. Years of hand-written FastAPI, Node.js, React and Python before AI.',
   experience: [
     {
       role: 'Software Developer',
@@ -27,7 +27,7 @@ export const resumeAI: Resume = {
         {
           title: 'AI-augmented delivery for Aegea, one of the largest sanitation groups in Brazil',
           bullets: [
-            'Authored a shared library of nine Claude Code skills and a root CLAUDE.md that every project folder inherits, so any teammate who opens Claude Code gets the same project bootstrap, ArcGIS API client, dashboard editing playbook, delivery document template and status reporting across 13 Aegea projects.',
+            'Authored a shared library of 15 Claude Code skills and a root CLAUDE.md that every project folder inherits, so any teammate who opens Claude Code gets the same project bootstrap, ArcGIS API client, dashboard editing playbook, delivery document template and status reporting across 13 Aegea projects.',
             'Connected Claude Code to ClickUp through MCP to build client status reports from Epic cards, per project and as a consolidated portfolio view refreshed by a scheduled daily routine, replacing hand-written status updates.',
             'Contributed to BizpokeBI, the team’s geospatial data platform (FastAPI, DuckDB and Apache Sedona, H3, Redis queues), and to its internal bizpoke MCP server, which gives Claude the dataset catalog, processing pipelines, jobs and ArcGIS tools, with every write gated by explicit approval and an audit log.',
             'Built an OAuth2 client for the ArcGIS Enterprise REST API with automatic backups before every edit and strict separation of production and staging portals, so the agent can update dashboards and web maps in bulk without risk.',
@@ -50,7 +50,7 @@ export const resumeAI: Resume = {
         },
       ],
       onePage: [
-        'Authored nine shared Claude Code skills and a root CLAUDE.md inherited by 13 Aegea projects: project bootstrap, ArcGIS API client, dashboard editing, delivery documents and status reporting.',
+        'Authored 15 shared Claude Code skills and a root CLAUDE.md inherited by 16 Aegea project folders: project bootstrap, ArcGIS API client, dashboard editing, delivery documents and status reporting.',
         'Connected Claude Code through MCP to ClickUp (status reports on a scheduled daily routine) and to BizpokeBI, our geospatial data platform, whose bizpoke MCP server I helped build.',
         'Cut a recurring geospatial workflow from 3+ hours to about 20 minutes with a reusable GeoPandas tool, and led DOMO front-end and mobile delivery (Equatorial Energia) in two-week sprints.',
       ],
@@ -91,6 +91,13 @@ export const resumeAI: Resume = {
       onePage: 'Claude agent with sub-agents in a Supabase Edge Function, n8n workflows, RLS with pgTAP tests, Next.js on Vercel.',
     },
     {
+      name: 'Oakenmile',
+      role: 'Client e-commerce store built with Claude Code · 2026',
+      text: 'A USD Shopify store for a client selling in the US, delivered in about five weeks with Claude Code: research, brand, 15 products with AI imagery, theme work and Google Shopping. Every live store change went through an Admin GraphQL change set with a dry run, a backup and my approval.',
+      links: [{ label: 'oakenmile.com', href: 'https://oakenmile.com' }],
+      onePage: 'Store delivered in five weeks with Claude Code; live changes gated by dry run and approval.',
+    },
+    {
       name: 'Miau Atelier',
       role: 'D2C e-commerce brand, built and run with Claude Code · 2026',
       text: 'A cat furniture brand for the US market: Shopify store in USD with Stripe, connected to Claude through a Composio MCP server; Python tooling over the Admin GraphQL API for products, media, metafields, policies and theme files; an AI art direction pipeline behind 15 live products; conversion work (buy-now flow, size and fit metafields, abandoned checkout emails, reviews) and Google Merchant Center.',
@@ -107,6 +114,7 @@ export const resumeAI: Resume = {
       ],
       printAllLinks: true,
       onePage: 'Static site migrated to Next.js on Vercel: PT/EN edge routing, dark mode, web CV that prints ATS PDFs with Playwright.',
+      webOnly: true,
     },
     {
       name: 'NAMMAN',

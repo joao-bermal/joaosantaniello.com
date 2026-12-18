@@ -14,9 +14,9 @@ export const resumeAIAgentsPT: Resume = {
   meta: { title: 'Currículo', description: 'João Vitor Bermal Santaniello, engenheiro de prompts e desenvolvedor de agentes de IA.' },
   headline: 'Engenheiro de Prompts e Desenvolvedor de Agentes de IA · API do Claude, MCP, Supabase e n8n',
   summary:
-    'Engenheiro de software com seis anos de experiência em produção que hoje constrói com IA no centro do trabalho. Desenvolvo agentes e automações com a API do Claude e o Claude Code: o Triage Desk, demo publicada de triagem de suporte para várias marcas, usa um agente orquestrador com subagentes de políticas e catálogo, ferramentas estritas, saídas estruturadas e prompt caching, a cerca de US$ 0,03 por ticket. Na Bizpoke, escrevi uma biblioteca de nove skills de Claude Code e um CLAUDE.md raiz usados em 13 projetos de clientes, e conectei o Claude ao ClickUp e à nossa plataforma de dados por MCP, com gravações sujeitas a aprovação. Como freelancer na Alignerr, escrevi problemas desenhados para derrubar modelos de ponta e revisei prompts e critérios de avaliação. Antes da IA, escrevi FastAPI, Node.js, React e Python à mão por anos. MBA em Engenharia de Software (USP/ESALQ, TCC em deep learning com nota 9/10) e inglês fluente com times dos EUA.',
+    'Engenheiro de software com seis anos de experiência em produção que hoje constrói com IA no centro do trabalho. Desenvolvo agentes e automações com a API do Claude e o Claude Code: o Triage Desk, demo publicada de triagem de suporte para várias marcas, usa um agente orquestrador com subagentes de políticas e catálogo, ferramentas estritas, saídas estruturadas e prompt caching, a cerca de US$ 0,03 por ticket. Na Bizpoke, escrevi uma biblioteca de 15 skills de Claude Code e um CLAUDE.md raiz usados em 16 pastas de projetos de clientes, e conectei o Claude ao ClickUp e à nossa plataforma de dados por MCP, com gravações sujeitas a aprovação. Como freelancer na Alignerr, escrevi problemas desenhados para derrubar modelos de ponta e revisei prompts e critérios de avaliação. Antes da IA, escrevi FastAPI, Node.js, React e Python à mão por anos. MBA em Engenharia de Software (USP/ESALQ, TCC em deep learning com nota 9/10) e inglês fluente com times dos EUA.',
   summaryShort:
-    'Engenheiro de software com seis anos em produção que hoje constrói agentes e automações com a API do Claude e o Claude Code. Agente orquestrador com subagentes no Triage Desk (US$ 0,03 por ticket), nove skills de Claude Code usadas em 13 projetos de clientes, conexões MCP com aprovação de gravações e avaliação de modelos de ponta na Alignerr. MBA (USP/ESALQ, TCC 9/10), inglês fluente.',
+    'Engenheiro de software com seis anos em produção que hoje constrói agentes e automações com a API do Claude e o Claude Code. Agente orquestrador com subagentes no Triage Desk (US$ 0,03 por ticket), 15 skills de Claude Code usadas em 16 pastas de projetos de clientes, conexões MCP com aprovação de gravações e avaliação de modelos de ponta na Alignerr. MBA (USP/ESALQ, TCC 9/10), inglês fluente.',
   experience: [
     {
       role: 'Desenvolvedor de Software',
@@ -27,7 +27,7 @@ export const resumeAIAgentsPT: Resume = {
         {
           title: 'Entrega com IA para a Aegea, um dos maiores grupos de saneamento do Brasil',
           bullets: [
-            'Escrevi uma biblioteca compartilhada de nove skills de Claude Code e um CLAUDE.md raiz herdado por todas as pastas de projeto, para que quem abrir o Claude Code no time tenha o mesmo bootstrap de projeto, cliente da API do ArcGIS, roteiro de edição de dashboards, modelo de documento de entrega e status report nos 13 projetos da Aegea.',
+            'Escrevi uma biblioteca compartilhada de 15 skills de Claude Code e um CLAUDE.md raiz herdado por todas as pastas de projeto, para que quem abrir o Claude Code no time tenha o mesmo bootstrap de projeto, cliente da API do ArcGIS, roteiro de edição de dashboards, modelo de documento de entrega e status report nos 13 projetos da Aegea.',
             'Conectei o Claude Code ao ClickUp via MCP para montar os status reports dos clientes a partir dos cards de Epic, por projeto e numa visão consolidada do portfólio atualizada por uma rotina diária agendada, no lugar de atualizações escritas à mão.',
             'Contribuí com o BizpokeBI, a plataforma de dados geoespaciais do time (FastAPI, DuckDB com Apache Sedona, H3, filas no Redis), e com o seu servidor MCP bizpoke, que dá ao Claude o catálogo de datasets, os pipelines de processamento, os jobs e as ferramentas do ArcGIS, com toda gravação sujeita a aprovação explícita e a um log de auditoria.',
             'Construí um cliente OAuth2 para a API REST do ArcGIS Enterprise com backup automático antes de cada edição e separação rígida entre produção e homologação, para o agente atualizar dashboards e web maps em lote sem risco.',
@@ -43,7 +43,7 @@ export const resumeAIAgentsPT: Resume = {
         },
       ],
       onePage: [
-        'Escrevi nove skills compartilhadas de Claude Code e um CLAUDE.md raiz herdado por 13 projetos da Aegea: bootstrap de projeto, cliente da API do ArcGIS, edição de dashboards, documentos de entrega e status reports.',
+        'Escrevi 15 skills compartilhadas de Claude Code e um CLAUDE.md raiz herdado por 16 pastas de projetos da Aegea: bootstrap de projeto, cliente da API do ArcGIS, edição de dashboards, documentos de entrega e status reports.',
         'Conectei o Claude Code por MCP ao ClickUp (status reports numa rotina diária agendada) e ao BizpokeBI, cujo servidor MCP ajudei a construir, com gravações sujeitas a aprovação e log de auditoria.',
         'Transformei falhas de sessões reais em salvaguardas nas skills, e reduzi um fluxo geoespacial de 3+ horas para cerca de 20 minutos com uma ferramenta em GeoPandas.',
       ],
@@ -82,6 +82,13 @@ export const resumeAIAgentsPT: Resume = {
       ],
       printAllLinks: true,
       onePage: 'Orquestrador Claude com subagentes, ferramentas estritas e saídas estruturadas numa Edge Function do Supabase, n8n, RLS com pgTAP e Next.js na Vercel.',
+    },
+    {
+      name: 'Oakenmile',
+      role: 'Loja de e-commerce nos EUA feita para um cliente com Claude Code · 2026',
+      text: 'Loja Shopify em dólar para um cliente que vende produtos para cães no carro e em casa nos EUA, entregue em cerca de cinco semanas: pesquisa de nicho e fornecedores, identidade visual, 15 produtos com imagens geradas por IA, trabalho no tema em Liquid, aprovação no Google Merchant Center e uma campanha de Google Shopping limitada a seis produtos pela taxa de conversão de equilíbrio. Toda mudança na loja passou por um change set em Python sobre a Admin GraphQL API com dry run, backup e minha aprovação, e hoje um agente, numa rotina semanal agendada, lê estoque, custos e resultados dos anúncios.',
+      links: [{ label: 'oakenmile.com', href: 'https://oakenmile.com' }],
+      onePage: 'Loja Shopify entregue a um cliente em cerca de cinco semanas com Claude Code: 15 produtos, change sets com dry run e aprovação, Google Shopping.',
     },
     {
       name: 'Miau Atelier',
