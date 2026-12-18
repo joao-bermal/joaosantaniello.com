@@ -3,7 +3,7 @@ import { resume, type Resume } from './resume';
 /**
  * Tailored English CV for AI Product Engineer roles (AI-native delivery with Claude Code,
  * Next.js on Vercel, e-commerce automation). Same layout as the main CV, printed from
- * /en/cv/pdf/ai/ and /en/cv/pdf/ai-one-page/ by scripts/build-cv.py into cv-tailored/
+ * /cv/pdf/ai/ and /cv/pdf/ai-one-page/ by scripts/build-cv.py into cv-tailored/
  * (kept out of public/docs). Only claims that can be shown in a repo, a live site or a
  * working folder. Style rule: no em or en dashes.
  */

@@ -6,7 +6,7 @@ import { LOCALE_COOKIE, type Locale } from '@/content/site';
 
 /**
  * Language link that remembers the visitor's explicit choice for a year.
- * vercel.json skips the automatic Accept-Language redirect when this cookie exists.
+ * English is the default at the root; there is no automatic language redirect.
  */
 export function LanguageSwitch({ target, href, label, aria }: { target: Locale; href: string; label: string; aria: string }) {
   return (

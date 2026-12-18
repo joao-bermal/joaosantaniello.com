@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: miauCopy.en.meta.title,
   description: miauCopy.en.meta.description,
   openGraph: { title: miauCopy.en.meta.title, description: miauCopy.en.meta.description, images: ['/assets/miau-atelier/site-product.webp'] },
-  alternates: { languages: { 'pt-BR': '/cases/miau-atelier/', en: '/en/cases/miau-atelier/' } },
+  alternates: { languages: { en: '/cases/miau-atelier/', 'pt-BR': '/pt/cases/miau-atelier/', 'x-default': '/cases/miau-atelier/' } },
 };
 
 export default function Page() {

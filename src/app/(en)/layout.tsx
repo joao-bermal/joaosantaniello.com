@@ -4,12 +4,12 @@ import { ThemeScript } from '@/components/ThemeScript';
 import { fontVariables } from '@/lib/fonts';
 import { siteUrl } from '@/lib/site-url';
 
-import '../../globals.css';
+import '../globals.css';
 
 export const metadata: Metadata = {
   metadataBase: siteUrl,
   title: { default: 'João Santaniello', template: '%s | João Santaniello' },
-  alternates: { languages: { 'pt-BR': '/', en: '/en/' } },
+  alternates: { languages: { en: '/', 'pt-BR': '/pt/', 'x-default': '/' } },
 };
 
 export default function EnglishLayout({ children }: { children: React.ReactNode }) {

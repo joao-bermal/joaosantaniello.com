@@ -28,20 +28,20 @@ TAILORED = ROOT / "cv-tailored"
 
 # route -> (file name, maximum page count). Public PDFs go to public/docs/.
 JOBS = {
-    "/cv/pdf/full/": ("Joao_Santaniello_Curriculo_PT.pdf", 2),
-    "/cv/pdf/one-page/": ("Joao_Santaniello_Curriculo_1pag_PT.pdf", 1),
-    "/en/cv/pdf/full/": ("Joao_Santaniello_CV_EN.pdf", 2),
-    "/en/cv/pdf/one-page/": ("Joao_Santaniello_Resume_EN.pdf", 1),
+    "/pt/cv/pdf/full/": ("Joao_Santaniello_Curriculo_PT.pdf", 2),
+    "/pt/cv/pdf/one-page/": ("Joao_Santaniello_Curriculo_1pag_PT.pdf", 1),
+    "/cv/pdf/full/": ("Joao_Santaniello_CV_EN.pdf", 2),
+    "/cv/pdf/one-page/": ("Joao_Santaniello_Resume_EN.pdf", 1),
 }
 
 # Tailored versions for specific roles: written to cv-tailored/ (git ignored), never published.
 TAILORED_JOBS = {
-    "/en/cv/pdf/ai/": ("Joao_Santaniello_CV_AI_Product_Engineer.pdf", 2),
-    "/en/cv/pdf/ai-one-page/": ("Joao_Santaniello_Resume_AI_Product_Engineer.pdf", 1),
-    "/cv/pdf/ai-agents/": ("Joao_Santaniello_Curriculo_Agentes_IA_PT.pdf", 2),
-    "/cv/pdf/ai-agents-one-page/": ("Joao_Santaniello_Curriculo_1pag_Agentes_IA_PT.pdf", 1),
-    "/en/cv/pdf/ai-lead/": ("Joao_Santaniello_CV_AI_Engineering_Lead.pdf", 2),
-    "/en/cv/pdf/ai-lead-one-page/": ("Joao_Santaniello_Resume_AI_Engineering_Lead.pdf", 1),
+    "/cv/pdf/ai/": ("Joao_Santaniello_CV_AI_Product_Engineer.pdf", 2),
+    "/cv/pdf/ai-one-page/": ("Joao_Santaniello_Resume_AI_Product_Engineer.pdf", 1),
+    "/pt/cv/pdf/ai-agents/": ("Joao_Santaniello_Curriculo_Agentes_IA_PT.pdf", 2),
+    "/pt/cv/pdf/ai-agents-one-page/": ("Joao_Santaniello_Curriculo_1pag_Agentes_IA_PT.pdf", 1),
+    "/cv/pdf/ai-lead/": ("Joao_Santaniello_CV_AI_Engineering_Lead.pdf", 2),
+    "/cv/pdf/ai-lead-one-page/": ("Joao_Santaniello_Resume_AI_Engineering_Lead.pdf", 1),
 }
 
 

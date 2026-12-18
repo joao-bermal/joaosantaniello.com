@@ -13,36 +13,14 @@
       "permanent": true
     },
     {
-      "source": "/",
-      "destination": "/en/",
-      "permanent": false,
-      "has": [
-        {
-          "type": "header",
-          "key": "accept-language"
-        }
-      ],
-      "missing": [
-        {
-          "type": "cookie",
-          "key": "site-lang"
-        },
-        {
-          "type": "header",
-          "key": "accept-language",
-          "value": "(?i).*pt.*"
-        },
-        {
-          "type": "header",
-          "key": "x-vercel-ip-country",
-          "value": "(?i)^(BR|PT|AO|MZ|CV|GW|ST|TL)$"
-        },
-        {
-          "type": "header",
-          "key": "user-agent",
-          "value": "(?i).*(bot|crawl|spider|slurp|preview|facebookexternalhit|whatsapp|linkedin|telegram|discord|embedly|vercel).*"
-        }
-      ]
+      "source": "/en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/:path*",
+      "destination": "/:path*",
+      "permanent": true
     }
   ]
 }

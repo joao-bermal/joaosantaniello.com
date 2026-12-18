@@ -19,7 +19,8 @@ export function Header({ locale, currentPath = '/' }: { locale: Locale; currentP
     { href: localePath(locale, '/cv/'), label: t.nav.cv, page: '/cv/' },
   ];
   // The language switch keeps the visitor on the equivalent page when it exists.
-  const switchHref = locale === 'pt' ? `/en${currentPath === '/' ? '/' : currentPath}` : currentPath;
+  // /suporte is Portuguese only, so from there the switch goes to the English home.
+  const switchHref = locale === 'en' ? localePath('pt', currentPath) : currentPath;
 
   return (
     <header className="sticky top-0 z-30 border-b border-line bg-paper/90 backdrop-blur-md">

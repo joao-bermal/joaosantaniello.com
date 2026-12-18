@@ -3,7 +3,7 @@ import { resume, type Resume } from './resume';
 /**
  * Tailored Portuguese CV for prompt engineer and AI agent developer roles (Claude API agents,
  * Claude Code skills and MCP, LLM evaluation). Same layout as the main CV, printed from
- * /cv/pdf/ai-agents/ and /cv/pdf/ai-agents-one-page/ by scripts/build-cv.py into cv-tailored/
+ * /pt/cv/pdf/ai-agents/ and /pt/cv/pdf/ai-agents-one-page/ by scripts/build-cv.py into cv-tailored/
  * (kept out of public/docs). Only claims already backed in resume.ts, a repo or a live site.
  * Style rule: no em or en dashes.
  */

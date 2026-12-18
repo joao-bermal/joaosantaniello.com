@@ -9,7 +9,7 @@ import '../globals.css';
 export const metadata: Metadata = {
   metadataBase: siteUrl,
   title: { default: 'João Santaniello', template: '%s | João Santaniello' },
-  alternates: { languages: { 'pt-BR': '/', en: '/en/' } },
+  alternates: { languages: { en: '/', 'pt-BR': '/pt/', 'x-default': '/' } },
 };
 
 export default function PortugueseLayout({ children }: { children: React.ReactNode }) {

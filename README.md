@@ -6,7 +6,7 @@ Next.js 16 (App Router) with static export: every page is rendered to HTML at bu
 
 ## Highlights
 
-- **Bilingual routing.** Portuguese at `/`, English at `/en/`, each with its own root layout so `<html lang>` is correct. A Vercel edge rule (`vercel.json`) sends visitors to `/en/` only when the browser lists no Portuguese and the country (`x-vercel-ip-country`) is not Portuguese speaking; a cookie keeps a manual choice.
+- **Bilingual routing.** English is the default at `/`, Portuguese at `/pt/`, each with its own root layout so `<html lang>` is correct. There is no automatic language redirect: the PT/EN switch in the header takes the visitor to the same page in the other language. Old `/en/...` addresses redirect to the root (`vercel.json`).
 - **Light and dark theme.** Light by default, dark on request, applied before first paint (no flash). Brand sections and the printed CV stay light.
 - **CV as code.** One content file renders the extended web CV (`/cv/`) and prints ATS-friendly PDFs with Playwright; the build fails if the full CV passes two pages or the resume passes one.
 - **Generated print flyers.** Local-service flyers are HTML templates rendered to PNG, with QR codes to `/suporte/`, so prices and branding live in code, not in image files.
@@ -16,12 +16,12 @@ Next.js 16 (App Router) with static export: every page is rendered to HTML at bu
 
 | Route | Content |
 |---|---|
-| `/`, `/en/` | Home: brand identity, e-commerce and custom development, with the Miau Atelier case featured |
-| `/cases/miau-atelier/`, `/en/cases/miau-atelier/` | Miau Atelier case study |
-| `/cv/`, `/en/cv/` | Extended CV with downloads of the full CV and the one-page resume |
+| `/`, `/pt/` | Home: brand identity, e-commerce and custom development, with the Miau Atelier case featured |
+| `/cases/miau-atelier/`, `/pt/cases/miau-atelier/` | Miau Atelier case study |
+| `/cv/`, `/pt/cv/` | Extended CV with downloads of the full CV and the one-page resume |
 | `/suporte/` | Local tech support, instrument care and quick creative work (Portuguese only, linked from the footer and the flyers) |
 
-The old `/miau-atelier/` address redirects to `/cases/miau-atelier/` (`vercel.json`).
+The old `/miau-atelier/` address redirects to `/cases/miau-atelier/`, and every old `/en/...` address to the same path at the root (`vercel.json`).
 
 ## Where to edit
 
@@ -44,8 +44,8 @@ Style rule: no em or en dashes in any copy.
 ```
 src/
 ├── app/
-│   ├── (pt)/            # <html lang="pt-BR">: home, case, CV, support
-│   └── (en)/en/         # <html lang="en">: home, case, CV
+│   ├── (en)/            # <html lang="en">, default at the root: home, case, CV
+│   └── (pt)/            # <html lang="pt-BR">: pt/ (home, case, CV) and suporte/
 ├── components/          # Header, Footer, HomePage, MiauCase, ResumePage, ResumeDocument, ThemeToggle, ...
 ├── content/             # all copy and data, per language
 └── lib/                 # fonts and site URL

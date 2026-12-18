@@ -6,7 +6,7 @@
 
 export type Locale = 'pt' | 'en';
 
-/** Cookie set by the language switch; vercel.json skips the automatic redirect when present. */
+/** Cookie set by the language switch to remember the visitor's choice (no automatic redirect uses it). */
 export const LOCALE_COOKIE = 'site-lang';
 
 export const contact = {
@@ -17,14 +17,14 @@ export const contact = {
   github: 'https://github.com/joao-bermal',
 };
 
-/** Base path of each locale ('' for Portuguese, '/en' for English). */
-export const localePath = (locale: Locale, path = '/') => (locale === 'en' ? `/en${path === '/' ? '/' : path}` : path);
+/** Base path of each locale: English is the default at the root, Portuguese lives under /pt. */
+export const localePath = (locale: Locale, path = '/') => (locale === 'pt' ? `/pt${path}` : path);
 
 export const ui = {
   pt: {
     nav: { home: 'Início', work: 'Cases', miau: 'Miau Atelier', services: 'Serviços', process: 'Processo', about: 'Sobre', cv: 'Currículo' },
     cta: 'Iniciar um projeto',
-    langSwitch: { label: 'EN', href: '/en/', aria: 'Read in English' },
+    langSwitch: { label: 'EN', href: '/', aria: 'Read in English' },
     theme: 'Alternar entre tema claro e escuro',
     footerLine: 'João Vitor Bermal Santaniello · São José dos Campos, SP',
     footer: {
@@ -43,7 +43,7 @@ export const ui = {
   en: {
     nav: { home: 'Home', work: 'Work', miau: 'Miau Atelier', services: 'Services', process: 'Process', about: 'About', cv: 'CV' },
     cta: 'Start a project',
-    langSwitch: { label: 'PT', href: '/', aria: 'Ler em português' },
+    langSwitch: { label: 'PT', href: '/pt/', aria: 'Ler em português' },
     theme: 'Toggle light and dark theme',
     footerLine: 'João Vitor Bermal Santaniello · São José dos Campos, Brazil',
     footer: {

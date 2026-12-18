@@ -3,7 +3,7 @@ import { resume, type Resume } from './resume';
 /**
  * Tailored English CV for AI engineering lead roles (AI-native engineers who turn LLM
  * capabilities into secure, tested agentic software, embedded with business teams). Same layout
- * as the main CV, printed from /en/cv/pdf/ai-lead/ and /en/cv/pdf/ai-lead-one-page/ by
+ * as the main CV, printed from /cv/pdf/ai-lead/ and /cv/pdf/ai-lead-one-page/ by
  * scripts/build-cv.py into cv-tailored/ (kept out of public/docs). Only claims that can be shown
  * in a repo, a live site or a working folder; the October 2026 multi-agent pilot is backed by
  * the report in the client repository (docs/relatorio-andamento-2026-10-22.md on master-rework).

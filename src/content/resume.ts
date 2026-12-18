@@ -367,7 +367,7 @@ const en: Resume = {
       text: 'A cat furniture brand for the US market, built end to end: brand identity, Shopify store in USD with Stripe, Python automation over the Admin GraphQL API and an AI image pipeline for product photography.',
       links: [
         { label: 'miauatelier.com', href: 'https://miauatelier.com' },
-        { label: 'Case study', href: '/en/cases/miau-atelier/' },
+        { label: 'Case study', href: '/cases/miau-atelier/' },
       ],
       details: [
         'Brand identity: name, palette, Playfair Display and Montserrat typography and a brand board that guides every product image.',
@@ -757,7 +757,7 @@ const pt: Resume = {
       text: 'Marca de móveis para gatos para o mercado americano, construída de ponta a ponta: identidade visual, loja Shopify em dólar com Stripe, automações em Python sobre a Admin GraphQL API e um pipeline de IA para fotografia de produto.',
       links: [
         { label: 'miauatelier.com', href: 'https://miauatelier.com' },
-        { label: 'Ver o case', href: '/cases/miau-atelier/' },
+        { label: 'Ver o case', href: '/pt/cases/miau-atelier/' },
       ],
       details: [
         'Identidade visual: nome, paleta, tipografia Playfair Display e Montserrat e um brand board que orienta cada imagem de produto.',
