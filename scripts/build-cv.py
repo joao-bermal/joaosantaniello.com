@@ -1,8 +1,10 @@
 """Print the CV routes to PDF.
 
-Run after `npm run build`: serves out/, prints each /cv/pdf/ route with Chrome and writes
-the PDFs to public/docs/ (committed, served by the site) and out/docs/ (current build).
-Tailored versions (TAILORED_JOBS) go to cv-tailored/ only, which git ignores.
+Run after `npm run build`: serves out/, prints every CV version listed in
+src/content/cv-versions.ts (read from out/cv-print-jobs.json) with Chrome and writes the PDFs
+to public/docs/ (committed, served by the site) and out/docs/ (current build). The main version
+goes to public/docs/, the others to public/docs/versions/ (linked only from the private
+/cv/versions/ page). Fails if a full CV passes two pages or a resume passes one.
 
     npm run build
     python scripts/build-cv.py
@@ -12,6 +14,7 @@ Needs: pip install playwright pypdf. Uses the installed Google Chrome.
 
 import functools
 import http.server
+import json
 import shutil
 import threading
 from pathlib import Path
@@ -23,29 +26,6 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "out"
 DOCS = ROOT / "public" / "docs"
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
-
-TAILORED = ROOT / "cv-tailored"
-
-# route -> (file name, maximum page count). Public PDFs go to public/docs/.
-JOBS = {
-    "/pt/cv/pdf/full/": ("Joao_Santaniello_Curriculo_PT.pdf", 2),
-    "/pt/cv/pdf/one-page/": ("Joao_Santaniello_Curriculo_1pag_PT.pdf", 1),
-    "/cv/pdf/full/": ("Joao_Santaniello_CV_EN.pdf", 2),
-    "/cv/pdf/one-page/": ("Joao_Santaniello_Resume_EN.pdf", 1),
-}
-
-# Tailored versions for specific roles: written to cv-tailored/ (git ignored), never published.
-TAILORED_JOBS = {
-    "/cv/pdf/ai/": ("Joao_Santaniello_CV_AI_Product_Engineer.pdf", 2),
-    "/cv/pdf/ai-one-page/": ("Joao_Santaniello_Resume_AI_Product_Engineer.pdf", 1),
-    "/pt/cv/pdf/ai-agents/": ("Joao_Santaniello_Curriculo_Agentes_IA_PT.pdf", 2),
-    "/pt/cv/pdf/ai-agents-one-page/": ("Joao_Santaniello_Curriculo_1pag_Agentes_IA_PT.pdf", 1),
-    "/cv/pdf/ai-lead/": ("Joao_Santaniello_CV_AI_Engineering_Lead.pdf", 2),
-    "/cv/pdf/ai-lead-one-page/": ("Joao_Santaniello_Resume_AI_Engineering_Lead.pdf", 1),
-    "/cv/pdf/agentic/": ("Joao_Santaniello_CV_Software_Engineer.pdf", 2),
-    "/cv/pdf/agentic-one-page/": ("Joao_Santaniello_Resume_Software_Engineer.pdf", 1),
-}
-
 
 def main() -> None:
     if not (OUT / "cv" / "pdf").exists():
@@ -66,15 +46,18 @@ def main() -> None:
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=CHROME)
         page = browser.new_page()
-        TAILORED.mkdir(exist_ok=True)
-        jobs = [(r, n, m, True) for r, (n, m) in JOBS.items()] + [(r, n, m, False) for r, (n, m) in TAILORED_JOBS.items()]
-        for route, name, max_pages, public in jobs:
+        jobs = json.loads((OUT / "cv-print-jobs.json").read_text(encoding="utf-8"))
+        for job in jobs:
+            route, max_pages = job["route"], job["maxPages"]
+            rel = job["pdf"].removeprefix("/docs/")
+            name = rel
             page.goto(base + route, wait_until="networkidle")
             page.evaluate("document.fonts.ready")
-            target = (DOCS if public else TAILORED) / name
+            target = DOCS / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
             page.pdf(path=str(target), format="A4", print_background=True, prefer_css_page_size=True)
-            if public:
-                shutil.copy2(target, OUT / "docs" / name)
+            (OUT / "docs" / rel).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(target, OUT / "docs" / rel)
             pages = len(PdfReader(target).pages)
             print(f"{name}: {pages} page(s)")
             if max_pages and pages > max_pages:

@@ -32,5 +32,16 @@
       "destination": "/:path*/",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/docs/versions/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ]
 }

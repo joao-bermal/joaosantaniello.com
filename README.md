@@ -19,6 +19,7 @@ Next.js 16 (App Router) with static export: every page is rendered to HTML at bu
 | `/`, `/pt/` | Home: brand identity, e-commerce and custom development, with the Miau Atelier case featured |
 | `/cases/miau-atelier/`, `/pt/cases/miau-atelier/` | Miau Atelier case study |
 | `/cv/`, `/pt/cv/` | Extended CV with downloads of the full CV and the one-page resume |
+| `/cv/versions/`, `/pt/cv/versions/` | Private library of every CV version in both languages (not linked, not indexed) |
 | `/suporte/` | Local tech support, instrument care and quick creative work (Portuguese only, linked from the footer and the flyers) |
 
 The old `/miau-atelier/` address redirects to `/cases/miau-atelier/`, and every old `/en/...` address to the same path at the root (`vercel.json`).
@@ -32,7 +33,7 @@ The old `/miau-atelier/` address redirects to `/cases/miau-atelier/`, and every 
 | Contact links | `contact` in `src/content/site.ts` |
 | Miau Atelier case | `src/content/miau-atelier.ts` |
 | CV (PT and EN, full and one page) | `src/content/resume.ts` |
-| Tailored CV variants for specific roles | `src/content/resume-ai.ts` |
+| CV versions for specific roles, each in PT and EN (registry, print routes, private library) | `src/content/cv-versions.ts` |
 | Local services price table | `src/content/support.ts` |
 | Colors and fonts | `src/app/globals.css`, `src/lib/fonts.ts` |
 | Images | `public/assets/` |
@@ -64,7 +65,7 @@ npm install
 npm run dev                  # http://localhost:3000
 npm run build                # static site in out/
 npm run lint
-python scripts/build-cv.py   # after a build: CV PDFs to public/docs/ (tailored ones to cv-tailored/, git ignored)
+python scripts/build-cv.py   # after a build: every CV version to public/docs/ (main) and public/docs/versions/ (the others)
 python scripts/flyers/build.py
 ```
 
